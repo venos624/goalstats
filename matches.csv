@@ -1515,6 +1515,7 @@ SC3,2026-10-10,Stirling,Kelty Hearts,2,1,7,3,2.37,3.52,2.48
 SP1,2026-10-10,Alaves,Ath Madrid,1,2,3,7,4.23,3.69,1.8
 SP1,2026-10-10,Barcelona,Getafe,3,0,8,1,1.08,11.73,23.81
 SP1,2026-10-10,Real Madrid,Villarreal,1,0,4,4,1.36,5.61,6.69
+SP1,2026-10-10,Vallecano,Ath Bilbao,0,5,6,6,2.7,3.34,2.55
 SP2,2026-10-10,Ceuta,Sabadell,1,2,4,3,3.09,3.19,2.2
 SP2,2026-10-10,Eldense,Cordoba,2,1,4,6,2.3,3.56,2.64
 SP2,2026-10-10,Celta B,Sociedad B,4,1,8,5,2.22,3.4,2.89
@@ -3058,3 +3059,40 @@ SP1,2026-12-07,Sevilla,Malaga,6,1,9,1,1.42,4.51,6.98
 SP2,2026-12-07,Burgos,Cadiz,4,3,7,5,1.77,3.41,4.17
 SP2,2026-12-07,Cordoba,Las Palmas,4,1,7,5,1.71,3.86,3.93
 T1,2026-12-07,Kasimpasa,Goztep,1,1,4,3,2.49,3.35,2.58
+E1,2026-12-08,Blackburn,Norwich,2,2,4,3,3.3,3.62,2.05
+E1,2026-12-08,Millwall,Sheffield United,2,2,2,7,2.46,3.33,2.79
+E1,2026-12-08,QPR,Wolves,0,1,4,4,3.19,3.43,2.16
+E1,2026-12-08,Swansea,Bolton,1,2,2,6,1.59,4.2,4.94
+E1,2026-12-08,West Brom,Cardiff,1,1,7,2,1.6,4.29,4.82
+E1,2026-12-08,Wrexham,Charlton,2,0,5,1,1.74,3.61,4.66
+E1,2026-12-08,Birmingham,Watford,3,3,5,6,1.43,4.57,6.61
+E1,2026-12-08,West Ham,Middlesbrough,0,2,3,8,2.23,3.49,2.99
+EC,2026-12-08,Boreham Wood,Sutton,2,2,8,6,1.29,5.11,7.5
+EC,2026-12-08,Aldershot,Altrincham,1,0,6,1,2.75,3.53,2.19
+EC,2026-12-08,Eastleigh,Hornchurch,1,0,4,3,2.22,3.36,2.83
+EC,2026-12-08,Harrogate,Woking,1,2,2,4,1.54,4.11,4.83
+EC,2026-12-08,Hartlepool,Forest Green,1,1,5,4,2.82,3.55,2.15
+EC,2026-12-08,Kidderminster,Carlisle,1,3,2,9,4.11,3.67,1.71
+EC,2026-12-08,Solihull,Worthing,4,2,7,6,2.23,3.62,2.64
+EC,2026-12-08,Southend,Boston Utd,3,2,6,4,1.42,4.68,5.53
+I2,2026-12-08,Benevento,Padova,3,1,7,3,1.5,3.99,5.73
+I2,2026-12-08,Carrarese,Pisa,2,0,3,2,2.69,3.02,2.55
+I2,2026-12-08,Vicenza,Mantova,1,4,4,11,3.33,3.34,2.04
+I2,2026-12-08,Ascoli,Juve Stabia,3,3,10,10,1.79,3.43,4.17
+I2,2026-12-08,Sampdoria,Modena,1,0,5,2,3.4,3.06,2.13
+E1,2026-12-09,Derby,Bristol City,3,0,7,4,2.49,3.32,2.73
+E1,2026-12-09,Lincoln,Stoke,2,0,8,3,3.08,3.24,2.3
+E1,2026-12-09,Preston,Portsmouth,0,1,1,3,2.93,3.2,2.41
+E1,2026-12-09,Southampton,Burnley,1,1,4,6,1.64,4.24,4.52
+EC,2026-12-09,Barrow,Tamworth,3,0,6,2,1.73,3.76,3.86
+EC,2026-12-09,Gateshead,Halifax,1,1,2,9,4.74,4.04,1.55
+EC,2026-12-09,Scunthorpe,Fylde,4,5,7,6,2.51,3.87,2.24
+EC,2026-12-09,Yeovil,Wealdstone,1,1,2,3,1.72,3.87,3.84
+I2,2026-12-09,Verona,Avellino,1,0,7,4,1.72,3.64,4.29
+I2,2026-12-09,Arezzo,Cesena,2,1,10,5,2.88,3.13,2.37
+I2,2026-12-09,Catanzaro,Virtus Entella,3,1,6,1,2.11,3.15,3.35
+I2,2026-12-09,Empoli,Sudtirol,0,2,1,5,2.42,3.12,2.81
+I2,2026-12-09,Palermo,Cremonese,2,2,8,5,1.82,3.6,3.81
+SP2,2026-12-09,Andorra,Mallorca,1,0,7,0,2.43,3.22,2.72
+SP2,2026-12-09,Castellon,Eibar,2,0,4,2,1.56,4.06,4.86
+SP2,2026-12-09,Granada,Tenerife,0,2,5,6,1.89,3.24,3.9
